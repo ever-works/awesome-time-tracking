@@ -7,7 +7,7 @@ A curated list of time tracking applications, libraries, and tools.
 This directory was built and is maintained using the [Ever Works](https://ever.works) Directory Builder platform.  
 The public-facing website is based on the open-source [Directory Website Template](https://github.com/ever-works/ever-works-website-template).
 
-> **3,292 items in 142 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [timetrack.ever.works](https://timetrack.ever.works).
+> **3,293 items in 142 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [timetrack.ever.works](https://timetrack.ever.works).
 
 ## 📑 Categories
 
@@ -113,7 +113,7 @@ The public-facing website is based on the open-source [Directory Website Templat
 - [Productivity Research](categories/productivity-research.md) (2)
 - [Productivity Tools](categories/productivity-tools.md) (75)
 - [Productivity Trend](categories/productivity-trend.md) (3)
-- [Project Management](categories/project-management.md) (64)
+- [Project Management](categories/project-management.md) (65)
 - [Project Management Practice](categories/project-management-practice.md) (3)
 - [Project Time Tracking](categories/project-time-tracking.md) (4)
 - [Remote Work Health](categories/remote-work-health.md) (1)
