@@ -7,7 +7,7 @@ A curated list of time tracking applications, libraries, and tools.
 This directory was built and is maintained using the [Ever Works](https://ever.works) Directory Builder platform.  
 The public-facing website is based on the open-source [Directory Website Template](https://github.com/ever-works/ever-works-website-template).
 
-> **3,293 items in 142 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [timetrack.ever.works](https://timetrack.ever.works).
+> **3,305 items in 142 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [timetrack.ever.works](https://timetrack.ever.works).
 
 ## 📑 Categories
 
@@ -16,10 +16,10 @@ The public-facing website is based on the open-source [Directory Website Templat
 - [Time Management Philosophy](categories/time-management-philosophy.md) (88)
 - [Practices](categories/practices.md) (299)
 - [AI Powered Time Tracking](categories/ai-powered-time-tracking.md) (45)
-- [Time Tracking Software](categories/time-tracking-software.md) (261)
+- [Time Tracking Software](categories/time-tracking-software.md) (262)
 - [Attendance & Payroll Management](categories/attendance-payroll-management.md) (60)
-- [Automatic Time Tracking](categories/automatic-time-tracking.md) (29)
-- [Productivity Tool](categories/productivity-tool.md) (151)
+- [Automatic Time Tracking](categories/automatic-time-tracking.md) (31)
+- [Productivity Tool](categories/productivity-tool.md) (152)
 - [Time Management Principle](categories/time-management-principle.md) (19)
 - [Time Management Technique](categories/time-management-technique.md) (117)
 - [Time Management Thought Leader](categories/time-management-thought-leader.md) (35)
@@ -34,7 +34,7 @@ The public-facing website is based on the open-source [Directory Website Templat
 - [Time Tracking Hardware](categories/time-tracking-hardware.md) (11)
 - [Time Tracking Research](categories/time-tracking-research.md) (43)
 - [Desktop Time Tracking Applications](categories/desktop-time-tracking-applications.md) (24)
-- [Developer Time Tracking](categories/developer-time-tracking.md) (15)
+- [Developer Time Tracking](categories/developer-time-tracking.md) (16)
 - [Mobile Time Tracking](categories/mobile-time-tracking.md) (36)
 - [Productivity Software](categories/productivity-software.md) (14)
 - [Productivity Technique](categories/productivity-technique.md) (14)
@@ -65,7 +65,7 @@ The public-facing website is based on the open-source [Directory Website Templat
 - [Creative Agencies](categories/creative-agencies.md) (1)
 - [Cross Platform Time Tracking](categories/cross-platform-time-tracking.md) (6)
 - [Developer Tools](categories/developer-tools.md) (4)
-- [Digital Wellness](categories/digital-wellness.md) (10)
+- [Digital Wellness](categories/digital-wellness.md) (11)
 - [Employee Monitoring](categories/employee-monitoring.md) (45)
 - [Employee Scheduling](categories/employee-scheduling.md) (23)
 - [equipment-fleet-time-tracking](categories/equipment-fleet-time-tracking.md) (5)
@@ -80,7 +80,7 @@ The public-facing website is based on the open-source [Directory Website Templat
 - [Government Compliance](categories/government-compliance.md) (1)
 - [GTD Software](categories/gtd-software.md) (3)
 - [Hardware & Physical Time Clocks](categories/hardware-physical-time-clocks.md) (13)
-- [Health & Break Reminders](categories/health-break-reminders.md) (10)
+- [Health & Break Reminders](categories/health-break-reminders.md) (12)
 - [Health & Wellness](categories/health-wellness.md) (7)
 - [Healthcare Time Tracking](categories/healthcare-time-tracking.md) (8)
 - [HR & Payroll Integration](categories/hr-payroll-integration.md) (8)
@@ -96,7 +96,7 @@ The public-facing website is based on the open-source [Directory Website Templat
 - [Neuroscience & Productivity](categories/neuroscience-productivity.md) (2)
 - [Nonprofit Practice](categories/nonprofit-practice.md) (1)
 - [Open Source](categories/open-source.md) (10)
-- [Open Source Time Trackers](categories/open-source-time-trackers.md) (4)
+- [Open Source Time Trackers](categories/open-source-time-trackers.md) (5)
 - [open-sources](categories/open-sources.md) (14)
 - [others](categories/others.md) (25)
 - [Payroll Integration](categories/payroll-integration.md) (1)
@@ -142,8 +142,8 @@ The public-facing website is based on the open-source [Directory Website Templat
 - [Time Tracking Principle](categories/time-tracking-principle.md) (3)
 - [Time Tracking Process](categories/time-tracking-process.md) (3)
 - [Time Tracking Tool](categories/time-tracking-tool.md) (2)
-- [Time Tracking Tools](categories/time-tracking-tools.md) (1)
-- [Time Tracking Utilities & Calculators](categories/time-tracking-utilities-calculators.md) (61)
+- [Time Tracking Tools](categories/time-tracking-tools.md) (2)
+- [Time Tracking Utilities & Calculators](categories/time-tracking-utilities-calculators.md) (64)
 - [time-tracking-cli-tools](categories/time-tracking-cli-tools.md) (63)
 - [Virtual Coworking Feature](categories/virtual-coworking-feature.md) (2)
 - [web-based-time-tracking](categories/web-based-time-tracking.md) (18)
